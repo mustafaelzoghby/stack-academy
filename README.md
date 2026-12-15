@@ -1,36 +1,30 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Stack Academy (ستاك أكاديمي — مصر)
 
-## Getting Started
+منصة تعليمية مصرية متكاملة (Full-Stack LMS & EdTech Platform) مبنية بـ **Next.js 15** و **TypeScript** و **Tailwind CSS** و **Prisma + SQLite**.
 
-First, run the development server:
+## المميزات الأساسية
+- **تغطية شاملة لمناهج مصر**: الثانوية العامة (علمي علوم / رياضة / أدبي)، الإعدادية، الابتدائية، الثانوية الأزهرية، المدارس الدولية (IG / SAT / EST)، والجامعات والبرمجة.
+- **بوابة الطالب الذكية (`/dashboard`)**: متابعة نسبة الإنجاز، محفظة الطالب بالـ **جنيه المصري (ج.م)**، نتائج الامتحانات، وسجل المعاملات.
+- **قاعة الدرس السينمائية (`/learn/[slug]`)**: مشغل فيديو تفاعلي مع التحكم في السرعة، تتبع إكمال الدروس، مذكرات PDF قابلة للطباعة والتحميل، وقسم "اسأل المعلم".
+- **محرك الامتحانات الفوري (`/quizzes/[id]`)**: اختبارات بنظام التابلت مع مؤقت وتصحيح تلقائي وتفسير علمي لكل سؤال.
+- **نظام أكواد وكروت الشحن (`/activate`)**: تفعيل الكورسات أو شحن المحفظة بأكواد `STACK-XXXX-XXXX` مثل نظام السناتر.
+- **الدفع المصري المتكامل**: فودافون كاش، إنستاباي، فوري، البطاقات البنكية، ومحفظة ستاك.
+- **البث المباشر (`/live`)**: قاعات بث تفاعلية مع سبورة وشات مباشر ورفع اليد.
+- **استوديو المعلم (`/teacher`) ولوحة الإدارة (`/admin`)**: إنشاء الكورسات، إضافة الحصص والاختبارات، جدولة البث المباشر، ومولد أكواد الشحن.
 
+## التشغيل المحلي
 ```bash
+git clone https://github.com/mustafaelzoghby/stack-academy.git
+cd stack-academy
+npm install
+npx prisma db push
+npx tsx prisma/seed.ts
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## بيانات المطور والتواصل
+- **المطور**: Mustafa Mahmoud (مصطفى محمود)
+- **البورتفوليو**: https://mustafa-mahmoud.vercel.app/
+- **GitHub**: https://github.com/mustafaelzoghby
+- **البريد الإلكتروني**: mustafaelzoghby7@gmail.com
+- **واتساب**: +20 109 342 1310 / +20 106 363 6663
